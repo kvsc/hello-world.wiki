@@ -17,10 +17,10 @@ The agile methodologies spans across different methods which are used to impleme
 
 **Features of Agile development Methodology:**
 * Quality is guaranteed as the product goes through a regular and thorough inspection process after every sprint it finishes.
-*Transparency is ensured between the product development team and the stakeholders so they get a glimpse of how the product development takes place. Such an endeavour ensures filling gap in communicating requirements between stakeholders and product owners. 
-*Early detection of defects or bugs saves a lot of time and effort in saving last minute corrections. Incremental releases in agile offers the opportunity to identify problems much earlier in the SDLC thus ensuring least bug prior release.
-*Continuous integration and iterative releases increases visibility and active participation of members for a particular project. An important aspect of agile methodology’s continuous integration approach is its adaptability to changes and eventually evolving throughout the process of product development and testing. 
-*Cost is predictable as the work is divided in a very calculative manner and hence the work is performed within fixed sprints or time frame. Therefore budget for an agile project is quite planned and in sorted manner. 
+* Transparency is ensured between the product development team and the stakeholders so they get a glimpse of how the product development takes place. Such an endeavour ensures filling gap in communicating requirements between stakeholders and product owners. 
+* Early detection of defects or bugs saves a lot of time and effort in saving last minute corrections. Incremental releases in agile offers the opportunity to identify problems much earlier in the SDLC thus ensuring least bug prior release.
+* Continuous integration and iterative releases increases visibility and active participation of members for a particular project. An important aspect of agile methodology’s continuous integration approach is its adaptability to changes and eventually evolving throughout the process of product development and testing. 
+* Cost is predictable as the work is divided in a very calculative manner and hence the work is performed within fixed sprints or time frame. Therefore budget for an agile project is quite planned and in sorted manner. 
 ## DevOps:
 DevOps is a methodology which states that development team and the operations team must work in a well-coordinated manner. 
 The idea of DevOps emerged as a result of a discussion concerning agile infrastructure. The concept gradually started taking shape in 2008-2009,during an event held in Belgium.According to reports, in Agile Toronto conference Andrew Shafer and Patrick Debois coined the term‘DevOps’ in their talk about agile infrastructure. 
