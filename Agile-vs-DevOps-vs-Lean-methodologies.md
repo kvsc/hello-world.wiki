@@ -26,6 +26,7 @@ DevOps is a methodology which states that development team and the operations te
 The idea of DevOps emerged as a result of a discussion concerning agile infrastructure. The concept gradually started taking shape in 2008-2009,during an event held in Belgium.According to reports, in Agile Toronto conference Andrew Shafer and Patrick Debois coined the term‘DevOps’ in their talk about agile infrastructure. 
 The ideology of DevOps is more of a cultural shift rather than a radical change throughout SDLC. Well we cannot specify a year or a date when DevOps was conceptualised, however it arose out of the need to have a robust system wherein we can be more participative and vocal about what’s going on, from the perspective of the sum total of people involved in the application being developed. 
 “Fewer failures, faster delivery”is what DevOps aims to seek. 
+
 **Features of DevOps:**
 * Continuous integration and delivery.
 * Lesser complexity as teams have a chance to divide their work into easily manageable task.
@@ -33,6 +34,7 @@ The ideology of DevOps is more of a cultural shift rather than a radical change 
 * Communication is improved.
 ## Lean:
 Lean software development is derived from ‘Lean manufacturing’. Lean manufacturing is a method wherein the idea is to minimise waste within a manufacturing system maintaining the efficiency in productivity. 
+
 **Principles on which Lean software development is based:**
 * Waste is anything in the context of software development life cycle, which doesn’t prove to be of much value in the process of software development. 
 * Building a system which can totally avoid a defect occurrence,completely by applying a defect tracking system which tracks partially completed work 
@@ -42,6 +44,6 @@ Lean software development is derived from ‘Lean manufacturing’. Lean manufac
 * Respect for people is another essential factor to maintain a coordination between project leaders and the team members
 * Lean methodology inculcates a value into the system thereby ensuring an optimised operation of the system
 ## Summary:
-1.Agile methodology emphasises on continuous integration of changes (feature/code/design) into any phase of the product development along with working in time frames.
-2.DevOps aims to align [Software development team](https://www.thinksys.com/services/software-development/) with the operations team (responsible for handling customer queries and feedback once the product is released) so that deviations could be handled efficiently 
-3.Lean development is a technique derived from traditional manufacturing companies followed by ‘Toyota Production System’, which used to apply waste management practices by releasing smaller increments of the work to be done at large. Wastes in this context includes Partial work, extra processes, switching between tasks, extra features etc. that add no value to the overall system being developed.
+1. Agile methodology emphasises on continuous integration of changes (feature/code/design) into any phase of the product development along with working in time frames.
+2. DevOps aims to align [Software development team](https://www.thinksys.com/services/software-development/) with the operations team (responsible for handling customer queries and feedback once the product is released) so that deviations could be handled efficiently 
+3. Lean development is a technique derived from traditional manufacturing companies followed by ‘Toyota Production System’, which used to apply waste management practices by releasing smaller increments of the work to be done at large. Wastes in this context includes Partial work, extra processes, switching between tasks, extra features etc. that add no value to the overall system being developed.
